@@ -1,0 +1,58 @@
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #38bdf8;
+  --subtext: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background-color: var(--bg);
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--text);
+}
+
+.clock-container {
+  background: var(--card);
+  padding: 2.5rem 3.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+.date-display {
+  color: var(--subtext);
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.time-display {
+  display: block;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+}
+
+button {
+  margin-top: 1.5rem;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--text);
+  background: transparent;
+  color: var(--text);
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: var(--text);
+  color: var(--bg);
+}
